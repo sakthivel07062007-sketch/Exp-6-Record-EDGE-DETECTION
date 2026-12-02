@@ -49,8 +49,8 @@ Display all edge-detected images for comparison.
 
 ## Developed By
 
-- **Name:** SIVANTH T
-- **Register No:** 212225240150
+- **Name:** SAKTHIVEL K
+- **Register No:** 212225240133
 
 ---
 
@@ -163,7 +163,8 @@ plt.show()
 
 ## Output
 
-![alt text](output_image.png)
+<img width="1497" height="952" alt="WhatsApp Image 2026-12-02 at 8 58 09 AM" src="https://github.com/user-attachments/assets/d14266a4-b483-4247-b4ae-e50c107a1aec" />
+
 
 ###  Sobel Edge Detector
 - Detects edges in horizontal and vertical directions  
